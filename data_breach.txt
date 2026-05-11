@@ -1,0 +1,3 @@
+Risk will be the individuals' sensitive personal and financial information being accessed and leaked (HyperionDev,2025).
+
+Changing the passwords of the breached accounts by using the password manager to generate and store strong and unique passwords, and adding MFA to add an extra layer of protection to the accounts.
